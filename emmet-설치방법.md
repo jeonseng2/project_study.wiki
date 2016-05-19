@@ -1,0 +1,1 @@
+* atom 좌측 상단 file -> install -> emmet 검색 (원활한 환경을 만들어주기위해)
