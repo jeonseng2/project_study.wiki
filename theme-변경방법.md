@@ -1,0 +1,1 @@
+* atom 화면 좌측상단 file -> settings -> theme
